@@ -14,7 +14,7 @@ export const site = {
 
   position: "Master's Student in Machine Learning & Data Science",
   /** Second line under the name. */
-  role: "Graduate Research Assistant, Northwestern University (Jan 2026 – Present)",
+  role: "Research Scientist, Medill Spiegel Research Center, Northwestern University (Jan 2026 – Present)",
   affiliation: "Northwestern University",
   affiliationUrl: "https://www.northwestern.edu",
   location: "Evanston, IL",
@@ -33,7 +33,7 @@ export const site = {
 
   /** Hero paragraphs. Keep factual and consistent with the CV. */
   intro: [
-    "I work with Edward C. Malthouse (Northwestern University) and Jing Yang (Boston University) on evaluating LLM-based recommender systems.",
+    "At the Medill Spiegel Research Center, I work with Edward C. Malthouse (Northwestern University) and Jing Yang (Boston University) on evaluating LLM-based recommender systems.",
     "My research asks how LLM-based recommenders decide under uncertainty: when a missing preference is worth a clarifying question, which options they retrieve and rank, and whether this behavior can be reproducibly audited.",
   ],
 
@@ -43,6 +43,7 @@ export const site = {
   keywords: [
     "Kun-Yu Lee",
     "Northwestern University",
+    "Medill Spiegel Research Center",
     "Large Language Models",
     "LLM evaluation",
     "LLM auditing",
