@@ -50,7 +50,7 @@ export const projects: Project[] = [
       "Second author. Designed and ran the evaluation experiments and analyzed the results.",
       "Contributed to the research framing and co-wrote the manuscripts.",
     ],
-    status: "arXiv preprint, 2026; related manuscripts under review",
+    status: "arXiv preprint, 2026; accepted at AAA 2027; related manuscripts under review",
     period: "Jan 2026 – Present",
     affiliation: "Northwestern University",
     collaborators: [

@@ -3,6 +3,10 @@ import type { NewsItem } from "./types";
 /** Recent updates, newest first. Keep 3–6 items; older ones can be deleted. */
 export const news: NewsItem[] = [
   {
+    date: "Nov 2026",
+    text: "\u201cThe Machine Brand Image: Evaluating LLM Recommendations Across Prompts and Models\u201d was accepted for presentation at the 2027 American Academy of Advertising (AAA) Conference.",
+  },
+  {
     date: "Sep 2026",
     text: "Started an industry capstone with Research Net.AI on benchmarking agentic orchestration.",
     link: { label: "Project", href: "/research/research-net-agentic-benchmarking" },

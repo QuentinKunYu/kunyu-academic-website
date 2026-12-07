@@ -80,10 +80,10 @@ export const publications: Publication[] = [
     id: "machine-brand-image-aaa",
     title: "The Machine Brand Image: Evaluating LLM Recommendations Across Prompts and Models",
     authors: ["Jing Yang", "Kun-Yu Lee", "Sanchary Pal", "Xueyan Feng", "Edward C. Malthouse"],
-    year: 2026,
-    // submittedTo: American Academy of Advertising (AAA) 2027 Conference
-    venue: "Manuscript",
-    status: "submitted",
+    year: 2027,
+    venue: "American Academy of Advertising (AAA) Conference, Las Vegas",
+    status: "accepted",
+    selected: true,
     relatedProjects: ["llm-brand-retrieval"],
   },
 ];
