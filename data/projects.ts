@@ -23,7 +23,7 @@ export const projects: Project[] = [
       "95% scenario-cluster bootstrap intervals",
     ],
     contribution: ["First author. Designed the benchmark and oracle, ran the evaluation, and analyzed the results."],
-    status: "Under review",
+    status: "Accepted at ECIR 2027 (short paper)",
     affiliation: "Northwestern University",
     collaborators: ["Edward C. Malthouse (Northwestern University)"],
     outcomes: [

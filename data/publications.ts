@@ -16,10 +16,9 @@ export const publications: Publication[] = [
     title:
       "Evaluating Whether LLM Recommendations Respond to the Decision Value of Missing Preferences",
     authors: ["Kun-Yu Lee", "Edward C. Malthouse"],
-    year: 2026,
-    // submittedTo: ECIR 2027 short paper track (Oct 2026); notification 7 Dec 2026
-    venue: "Manuscript",
-    status: "submitted",
+    year: 2027,
+    venue: "European Conference on Information Retrieval (ECIR), short paper",
+    status: "accepted",
     selected: true,
     relatedProjects: ["clarifying-questions-llm-recommenders"],
   },
